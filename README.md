@@ -11,6 +11,6 @@ Included resources:
 
 ## Support
 
-You can optionally support general open-source development through [Ko-fi](https://ko-fi.com/jukenews). Donations are optional and never required.
+You can optionally support general open-source development through [Ko-fi](https://ko-fi.com/juke). Donations are optional and never required.
 
 - **[GoFundMe](https://gofund.me/267a0abd9)** — help me pay for my medical bills (optional and never required).
